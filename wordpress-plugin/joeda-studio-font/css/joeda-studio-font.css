@@ -1,0 +1,71 @@
+/* JoeDA Studio font. SIL Open Font License 1.1, see OFL.txt */
+@font-face {
+  font-family: 'JoeDA Studio';
+  src: url('../fonts/JoeDAStudio-Light.eot');
+  src: url('../fonts/JoeDAStudio-Light.eot?#iefix') format('embedded-opentype'),
+       url('../fonts/JoeDAStudio-Light.woff2') format('woff2'),
+       url('../fonts/JoeDAStudio-Light.woff') format('woff'),
+       url('../fonts/JoeDAStudio-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'JoeDA Studio';
+  src: url('../fonts/JoeDAStudio-Regular.eot');
+  src: url('../fonts/JoeDAStudio-Regular.eot?#iefix') format('embedded-opentype'),
+       url('../fonts/JoeDAStudio-Regular.woff2') format('woff2'),
+       url('../fonts/JoeDAStudio-Regular.woff') format('woff'),
+       url('../fonts/JoeDAStudio-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'JoeDA Studio';
+  src: url('../fonts/JoeDAStudio-Medium.eot');
+  src: url('../fonts/JoeDAStudio-Medium.eot?#iefix') format('embedded-opentype'),
+       url('../fonts/JoeDAStudio-Medium.woff2') format('woff2'),
+       url('../fonts/JoeDAStudio-Medium.woff') format('woff'),
+       url('../fonts/JoeDAStudio-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'JoeDA Studio';
+  src: url('../fonts/JoeDAStudio-SemiBold.eot');
+  src: url('../fonts/JoeDAStudio-SemiBold.eot?#iefix') format('embedded-opentype'),
+       url('../fonts/JoeDAStudio-SemiBold.woff2') format('woff2'),
+       url('../fonts/JoeDAStudio-SemiBold.woff') format('woff'),
+       url('../fonts/JoeDAStudio-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'JoeDA Studio';
+  src: url('../fonts/JoeDAStudio-Bold.eot');
+  src: url('../fonts/JoeDAStudio-Bold.eot?#iefix') format('embedded-opentype'),
+       url('../fonts/JoeDAStudio-Bold.woff2') format('woff2'),
+       url('../fonts/JoeDAStudio-Bold.woff') format('woff'),
+       url('../fonts/JoeDAStudio-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'JoeDA Studio';
+  src: url('../fonts/JoeDAStudio-ExtraBold.eot');
+  src: url('../fonts/JoeDAStudio-ExtraBold.eot?#iefix') format('embedded-opentype'),
+       url('../fonts/JoeDAStudio-ExtraBold.woff2') format('woff2'),
+       url('../fonts/JoeDAStudio-ExtraBold.woff') format('woff'),
+       url('../fonts/JoeDAStudio-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Handy class: <span class="joeda-font">...</span>. Falls back to Space Grotesk, then the system sans-serif. */
+.joeda-font { font-family: 'JoeDA Studio', 'Space Grotesk', sans-serif; }

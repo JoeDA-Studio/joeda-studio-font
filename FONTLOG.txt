@@ -1,0 +1,79 @@
+FONTLOG for JoeDA Studio
+
+2026-12-15  Version 1.900
+- Light to Bold: capitals, figures and symbols now +35% thicker uprights
+  (was +50%); lowercase stays +25%.
+- New weight: ExtraBold (800), cut from Space Grotesk's heaviest master
+  with +50% uprights on capitals, figures and symbols and +35% on
+  lowercase. Plugin CSS adds the 800 @font-face.
+
+2026-12-15  Version 1.800
+- Lowercase uprights reduced to +25% thicker (was +35%). Capitals,
+  figures and symbols stay +50%.
+
+2026-12-15  Version 1.700
+- Uprights: lowercase letters (and lowercase ligatures, dotless i/j)
+  now +35% thicker; capitals, figures and symbols stay +50%.
+
+2026-12-15  Version 1.600
+- Tighter overall: every character loses the same amount on each side,
+  20% of the typical lowercase side space (Light 19, Regular 18,
+  Medium 17, SemiBold 16, Bold 15 units per side). The space character
+  is unchanged. Kerning unchanged. (spacing.py, tighten)
+
+2026-12-15  Version 1.500
+- Spacing review: lowercase-to-lowercase spacing measured even (within
+  1 unit of the median in the x-height band). Capitals were a little
+  tight next to lowercase (straights about 6 units, rounds about 13).
+  All capitals now get the same small extra side space, and round or
+  tight sides get half of what was still missing (spacing.py,
+  caps_to_lowercase). Open shapes (T, V, W, Y, F) are unchanged.
+
+2026-12-15  Version 1.400
+- Lowercase j: longer hook (reaches 80% of a stem further left).
+  Accented j forms follow.
+- New formats: OpenType CFF (.otf, subroutinized), WOFF (.woff) and
+  Embedded OpenType (.eot), alongside .ttf and .woff2
+  (source/formats.py). WordPress plugin: plugins/joeda-studio-font.
+
+2026-12-15  Version 1.300
+- Lowercase a redrawn closer to the JoeDA logo: no foot on the stem
+  (straight, flat-bottomed stem), wider bowl, and a flat top hood with
+  a square, vertical end. Accented a's follow automatically.
+- Re-spaced every character optically (source/spacing.py): the white
+  area beside each side of a letter is evened out within its zone
+  (x-height for lowercase, cap height for capitals and figures), with
+  a depth limit for open shapes, calibrated to Space Grotesk's own n, o,
+  H and O spacing. Accented letters follow their base letter.
+- Kerning trimmed to pairs with diagonal or open shapes (A V W Y T L P
+  F K X Z v w y k x r f t z, quotes, period, comma, hyphen); round and
+  straight pairs now rely on the new spacing.
+
+2026-12-15  Version 1.200
+- Uprights now 50% of the stem thicker (was 35%). Narrow characters
+  (I, l, i, |, !, punctuation) keep the extra thickness by taking a
+  little of their side spacing, so every stroke matches.
+- Capital J is now exactly as wide as capital D in every weight: the
+  top bar and bottom hook reach further left; the stem is unchanged.
+
+2026-12-15  Version 1.100
+- Uprights thickened: every glyph's vertical strokes are 35% of the
+  stem heavier (sideways only), then each glyph is narrowed back to its
+  original width. Heights, horizontal strokes and spacing are unchanged;
+  inner spaces are a little narrower, so letters read slightly taller.
+  Script: source/embolden.py (called from source/build.py).
+
+JoeDA Studio is a modified version of Space Grotesk
+(https://github.com/floriankarsten/space-grotesk), used under the
+SIL Open Font License 1.1. Space Grotesk has no Reserved Font Name.
+
+2026-12-15  Version 1.000
+- Capital J: the top bar now sticks out to the left only and is flush
+  with the stem on the right, to match the JoeDA logo lettering. The
+  advance width of J is reduced by the removed overhang.
+- Static weights cut from the variable font: Light 300, Regular 400,
+  Medium 500, SemiBold 600, Bold 700.
+- Character set trimmed to Basic Latin, Latin-1 Supplement and common
+  punctuation, symbols and arrows (dashes, curly quotes, bullet,
+  ellipsis, euro, trademark, minus, arrows) to keep files small.
+- Renamed to "JoeDA Studio". Rebuild with source/build.py (fontTools).
