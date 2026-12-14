@@ -6,12 +6,12 @@ Released under the SIL Open Font License 1.1: free for commercial use. Built fro
 
 ## Download
 
-**[Download the latest release](https://github.com/JoeDA-Studio/joeda-studio-font/releases/latest)**: two zip files, attached under *Assets*.
+Version 1.900 · six weights: Light 300, Regular 400, Medium 500, SemiBold 600, Bold 700, ExtraBold 800.
 
-| File | What it is |
+| Download | What it is |
 |---|---|
-| `JoeDA-Studio-font-<version>.zip` | All font files: `desktop/` (.otf, .ttf) and `web/` (.woff2, .woff, .ttf, .eot), with the licence |
-| `joeda-studio-font-wordpress-plugin-<version>.zip` | WordPress plugin. Upload it in Plugins > Add New > Upload Plugin |
+| **[JoeDA-Studio-font.zip](https://github.com/JoeDA-Studio/joeda-studio-font/raw/main/downloads/JoeDA-Studio-font.zip)** | All font files: `desktop/` (.otf, .ttf) to install on Windows or Mac, and `web/` (.woff2, .woff, .ttf, .eot) for websites, with the licence |
+| **[joeda-studio-font-wordpress-plugin.zip](https://github.com/JoeDA-Studio/joeda-studio-font/raw/main/downloads/joeda-studio-font-wordpress-plugin.zip)** | WordPress plugin. Plugins > Add New > Upload Plugin, then pick "JoeDA Studio" in Elementor's Typography > Family (works with free Elementor) |
 
 See `JoeDA-Studio-all-characters.png` for every character.
 
