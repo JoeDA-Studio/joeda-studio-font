@@ -1,11 +1,17 @@
 # JoeDA Studio font
 
 Released under the SIL Open Font License 1.1: free for commercial use. Built from an open-source font under the same licence; its original copyright notice is kept in `OFL.txt`, as the licence requires.
-Design changes: the capital J's top bar sticks out to the left, like the
-J in the JoeDA logo, and J is as wide as D. The upright strokes are thicker at the
-same letter widths (Light to Bold: +25% lowercase, +35% everything else; ExtraBold: +35% lowercase, +50% everything else), so the letters look a little taller.
-The lowercase a follows the logo's a, and every character is optically
-re-spaced. ![All weights](JoeDA-Studio-weights.png)
+
+![All weights](JoeDA-Studio-weights.png)
+
+## Download
+
+**[Download the latest release](https://github.com/JoeDA-Studio/joeda-studio-font/releases/latest)**: two zip files, attached under *Assets*.
+
+| File | What it is |
+|---|---|
+| `JoeDA-Studio-font-<version>.zip` | All font files: `desktop/` (.otf, .ttf) and `web/` (.woff2, .woff, .ttf, .eot), with the licence |
+| `joeda-studio-font-wordpress-plugin-<version>.zip` | WordPress plugin. Upload it in Plugins > Add New > Upload Plugin |
 
 See `JoeDA-Studio-all-characters.png` for every character.
 
