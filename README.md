@@ -8,10 +8,19 @@ Released under the SIL Open Font License 1.1: free for commercial use. Built fro
 
 Version 1.900 · six weights: Light 300, Regular 400, Medium 500, SemiBold 600, Bold 700, ExtraBold 800.
 
-| Download | What it is |
-|---|---|
-| **[JoeDA-Studio-font.zip](https://github.com/JoeDA-Studio/joeda-studio-font/raw/main/downloads/JoeDA-Studio-font.zip)** | All font files: `desktop/` (.otf, .ttf) to install on Windows or Mac, and `web/` (.woff2, .woff, .ttf, .eot) for websites, with the licence |
-| **[joeda-studio-font-wordpress-plugin.zip](https://github.com/JoeDA-Studio/joeda-studio-font/raw/main/downloads/joeda-studio-font-wordpress-plugin.zip)** | WordPress plugin. Plugins > Add New > Upload Plugin, then pick "JoeDA Studio" in Elementor's Typography > Family (works with free Elementor) |
+| Download | Location in this repo | What it is |
+|---|---|---|
+| **[joeda-studio-font-complete.zip](https://github.com/JoeDA-Studio/joeda-studio-font/raw/main/downloads/joeda-studio-font-complete.zip)** | `downloads/joeda-studio-font-complete.zip` | **The complete package, ready to upload to WordPress.** A WordPress plugin that also carries every font file (.woff2, .woff, .ttf, .otf, .eot in all six weights), the licence, this README and the previews |
+| **[JoeDA-Studio-font.zip](https://github.com/JoeDA-Studio/joeda-studio-font/raw/main/downloads/JoeDA-Studio-font.zip)** | `downloads/JoeDA-Studio-font.zip` | Font files only, for your computer or other apps: `desktop/` (.otf, .ttf) and `web/` (.woff2, .woff, .ttf, .eot) |
+
+### Install in WordPress and Elementor
+
+1. Download **joeda-studio-font-complete.zip**. Don't unzip it.
+2. In WordPress: **Plugins > Add New > Upload Plugin**, choose the zip, then **Install Now** and **Activate**.
+3. In Elementor (free or Pro): open any widget's **Typography > Family** and pick **JoeDA Studio**. It's at the top of the list, in its own group. Weights 300 to 800 all work.
+4. In your own CSS: `font-family: 'JoeDA Studio', sans-serif;` or add the class `joeda-font`.
+
+**Elementor Pro's Custom Fonts screen** isn't needed once the plugin is active. If you'd rather use it, unzip the complete package and upload the files from its `fonts/` folder (one WOFF2, WOFF and TTF per weight) under **Elementor > Custom Fonts > Add New**.
 
 See `JoeDA-Studio-all-characters.png` for every character.
 
@@ -21,10 +30,6 @@ See `JoeDA-Studio-all-characters.png` for every character.
 | `web/` | `.woff2`, `.woff`, `.ttf`, `.eot` | Websites. Browsers pick the first they support (usually WOFF2, ~16 KB) |
 
 Each format comes in Light 300, Regular 400, Medium 500, SemiBold 600, Bold 700 and ExtraBold 800.
-
-**WordPress + Elementor (free):** install the plugin in `wordpress-plugin/joeda-studio-font`
-(zip the `wordpress-plugin/joeda-studio-font` folder): Plugins > Add New >
-Upload Plugin. "JoeDA Studio" then appears at the top of Elementor's font list.
 
 Characters: A–Z, a–z, 0–9, all keyboard symbols, accented Latin letters
 (À–ÿ), curly quotes, dashes, bullet, ellipsis, € £ ¥ © ® ™, arrows.
