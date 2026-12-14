@@ -1,9 +1,13 @@
 FONTLOG for JoeDA Studio
 
+2026-12-15  Version 1.900 (metadata)
+- Version string no longer names the source font. Only the required
+  copyright notice mentions it (OFL.txt and the font's copyright field).
+
 2026-12-15  Version 1.900
 - Light to Bold: capitals, figures and symbols now +35% thicker uprights
   (was +50%); lowercase stays +25%.
-- New weight: ExtraBold (800), cut from Space Grotesk's heaviest master
+- New weight: ExtraBold (800), cut from the source font's heaviest master
   with +50% uprights on capitals, figures and symbols and +35% on
   lowercase. Plugin CSS adds the 800 @font-face.
 
@@ -43,7 +47,7 @@ FONTLOG for JoeDA Studio
 - Re-spaced every character optically (source/spacing.py): the white
   area beside each side of a letter is evened out within its zone
   (x-height for lowercase, cap height for capitals and figures), with
-  a depth limit for open shapes, calibrated to Space Grotesk's own n, o,
+  a depth limit for open shapes, calibrated to the source font's own n, o,
   H and O spacing. Accented letters follow their base letter.
 - Kerning trimmed to pairs with diagonal or open shapes (A V W Y T L P
   F K X Z v w y k x r f t z, quotes, period, comma, hyphen); round and
@@ -63,9 +67,10 @@ FONTLOG for JoeDA Studio
   inner spaces are a little narrower, so letters read slightly taller.
   Script: source/embolden.py (called from source/build.py).
 
-JoeDA Studio is a modified version of Space Grotesk
-(https://github.com/floriankarsten/space-grotesk), used under the
-SIL Open Font License 1.1. Space Grotesk has no Reserved Font Name.
+JoeDA Studio is a modified version of an open-source font used under
+the SIL Open Font License 1.1. The original copyright notice is kept
+in OFL.txt and in the font files, as the licence requires. The source
+font has no Reserved Font Name.
 
 2026-12-15  Version 1.000
 - Capital J: the top bar now sticks out to the left only and is flush

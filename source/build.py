@@ -7,7 +7,8 @@ from embolden import embolden_x
 from spacing import respace, prune_kerning, remember_adv, caps_to_lowercase, tighten
 # (source weight, style name, weight class, uprights for capitals/figures/symbols, uprights for lowercase)
 import os
-SRC='/tmp/jfont/SpaceGrotesk.ttf'; OUT='/tmp/jfont/out'
+SRC='/tmp/jfont/source-font.ttf'   # the upstream OFL font (its copyright is in OFL.txt)
+OUT='/tmp/jfont/out'
 STYLES=[(300,'Light',300,0.35,0.25),(400,'Regular',400,0.35,0.25),(500,'Medium',500,0.35,0.25),
         (600,'SemiBold',600,0.35,0.25),(700,'Bold',700,0.35,0.25),(700,'ExtraBold',800,0.50,0.35)]
 UNI=list(range(0x20,0x7F))+list(range(0xA0,0x100))+[0x131,0x152,0x153,0x2013,0x2014,0x2018,0x2019,0x201A,0x201C,0x201D,0x201E,0x2020,0x2021,0x2022,0x2026,0x2030,0x2039,0x203A,0x2044,0x20AC,0x2122,0x2190,0x2191,0x2192,0x2193,0x2212,0x2248,0x2260,0x2264,0x2265]
@@ -128,7 +129,7 @@ for w,st,wclass,UPRIGHT,UPRIGHT_LC in STYLES:
     n.setName(cr+' Modifications Copyright 2026 Joe D. Angsioco (JoeDA Studio).',0,3,1,0x409)
     n.setName(legacy_fam,1,3,1,0x409); n.setName(legacy_sub,2,3,1,0x409)
     n.setName('1.900;JoeDA Studio;'+ps,3,3,1,0x409); n.setName(fam+' '+st,4,3,1,0x409)
-    n.setName('Version 1.900; based on Space Grotesk',5,3,1,0x409); n.setName(ps,6,3,1,0x409)
+    n.setName('Version 1.900',5,3,1,0x409); n.setName(ps,6,3,1,0x409)
     n.setName(fam,16,3,1,0x409); n.setName(st,17,3,1,0x409)
     n.setName('This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org',13,3,1,0x409)
     n.setName('https://openfontlicense.org',14,3,1,0x409)

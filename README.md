@@ -1,6 +1,6 @@
 # JoeDA Studio font
 
-Based on Space Grotesk (SIL Open Font License 1.1, free for commercial use).
+Released under the SIL Open Font License 1.1: free for commercial use. Built from an open-source font under the same licence; its original copyright notice is kept in `OFL.txt`, as the licence requires.
 Design changes: the capital J's top bar sticks out to the left, like the
 J in the JoeDA logo, and J is as wide as D. The upright strokes are thicker at the
 same letter widths (Light to Bold: +25% lowercase, +35% everything else; ExtraBold: +35% lowercase, +50% everything else), so the letters look a little taller.
@@ -26,7 +26,7 @@ Characters: A–Z, a–z, 0–9, all keyboard symbols, accented Latin letters
 ## Use on the website (without the plugin)
 
 Load only the weights a page uses (the header logo needs Bold only).
-If the file fails to load, the browser falls back to Space Grotesk
+If the file fails to load, the browser falls back to the next font in the list
 from Google Fonts, then to the system sans-serif.
 
 ```css
@@ -42,7 +42,7 @@ from Google Fonts, then to the system sans-serif.
   font-display: swap;
 }
 .logo-word {
-  font-family: 'JoeDA Studio', 'Space Grotesk', sans-serif;
+  font-family: 'JoeDA Studio', sans-serif;
   font-weight: 700;
 }
 ```

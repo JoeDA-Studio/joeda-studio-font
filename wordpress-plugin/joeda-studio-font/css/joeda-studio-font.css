@@ -67,5 +67,5 @@
   font-display: swap;
 }
 
-/* Handy class: <span class="joeda-font">...</span>. Falls back to Space Grotesk, then the system sans-serif. */
-.joeda-font { font-family: 'JoeDA Studio', 'Space Grotesk', sans-serif; }
+/* Handy class: <span class="joeda-font">...</span>. If the font fails to load, the next font in the list is used. */
+.joeda-font { font-family: 'JoeDA Studio', sans-serif; }
